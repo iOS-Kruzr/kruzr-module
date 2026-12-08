@@ -1,0 +1,1711 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target x86_64-apple-ios18.6-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name KruzrModule
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import AVFAudio
+import AVFoundation
+import CallKit
+import Contacts
+import CoreBluetooth
+import CoreData
+import CoreLocation
+import CoreMotion
+import CryptoKit
+import Foundation
+import MapKit
+import MessageUI
+import Network
+import Speech
+import Swift
+import SystemConfiguration
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import os
+public struct DrivingBehaviourScoreChange : Swift::Encodable {
+  public var overallScore: Swift::Double?
+  public var overallScoreDelta: Swift::Double?
+  public var hardAcceleration: Swift::Double?
+  public var hardAccelerationDelta: Swift::Double?
+  public var speeding: Swift::Double?
+  public var speedingDelta: Swift::Double?
+  public var braking: Swift::Double?
+  public var brakingDelta: Swift::Double?
+  public var laneChange: Swift::Double?
+  public var laneChangeDelta: Swift::Double?
+  public var hardTurn: Swift::Double?
+  public var hardTurnDelta: Swift::Double?
+  public var fatigue: Swift::Double?
+  public var fatigueDelta: Swift::Double?
+  public var distraction: Swift::Double?
+  public var distractionDelta: Swift::Double?
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+public enum DataSync {
+  case WIFI_ONLY
+  case WIFI_OR_CELLULAR
+  public static func == (a: KruzrModule::DataSync, b: KruzrModule::DataSync) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers nonisolated public class Trip : CoreData::NSManagedObject {
+  @objc override nonisolated dynamic public init(entity: CoreData::NSEntityDescription, insertInto context: CoreData::NSManagedObjectContext?)
+  @objc deinit
+}
+public typealias TripCoreDataPropertiesSet = Foundation::NSSet
+extension KruzrModule::Trip {
+  @nonobjc public class func fetchRequest() -> CoreData::NSFetchRequest<KruzrModule::Trip>
+  @objc @NSManaged nonisolated dynamic public var build: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var carBluetoothMacId: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var device: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var endCause: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var fleetNumber: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var fleetType: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var isCopassanger: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var isSynced: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var locationPermissionAuthorizationStatus: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var policyNumber: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripEndCreated: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripEndLatitude: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripEndLongitude: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripEndTime: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripEventSynced: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripId: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripSensorSynced: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripStartCreated: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripStartedMode: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripStartlatitude: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripStartLongitude: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripStartTime: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripType: Swift::Int32 {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var userId: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var version: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var wasCarNearbyDuringTrip: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var connectedVehicleId: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var savedVehicleIds: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripEvents: Foundation::NSSet? {
+    @objc get
+    @objc set
+  }
+}
+extension KruzrModule::Trip {
+  @objc(addTripEventsObject:) @NSManaged nonisolated dynamic public func addToTripEvents(_ value: KruzrModule::TripEvent)
+  @objc(removeTripEventsObject:) @NSManaged nonisolated dynamic public func removeFromTripEvents(_ value: KruzrModule::TripEvent)
+  @objc(addTripEvents:) @NSManaged nonisolated dynamic public func addToTripEvents(_ values: Foundation::NSSet)
+  @objc(removeTripEvents:) @NSManaged nonisolated dynamic public func removeFromTripEvents(_ values: Foundation::NSSet)
+}
+extension KruzrModule::Trip : Swift::Identifiable {
+  public typealias ID = Swift::ObjectIdentifier
+}
+public let logFolder: Swift::String
+public let logZipFolder: Swift::String
+public let logFileName: Swift::String
+public let kruzrLicenseKey: Swift::String
+public let iciciToken: Swift::String
+@objc @_inheritsConvenienceInitializers public class CommunicationManager : ObjectiveC::NSObject {
+  public static var sharedInstance: KruzrModule::CommunicationManager
+  weak public var messageDelegate: (any KruzrModule::MessagesProtocolDelegate)?
+  public func fetchAllContacts(afterCompletion: @escaping (_ success: Swift::Bool, _ results: [Contacts::CNContact], _ error: Swift::String) -> Swift::Void)
+  public func fetchAllContactsFromName(textString: Swift::String, afterCompletion: @escaping (_ success: Swift::Bool, _ results: [Contacts::CNContact], _ error: Swift::String) -> Swift::Void)
+  public func call(number: Swift::String, afterCompletion: @escaping (_ status: Swift::Bool, _ message: Swift::String) -> Swift::Void)
+  public func message(messageType: KruzrModule::MessageType, number: Swift::String, message: Swift::String)
+  @objc override dynamic public init()
+  @objc deinit
+}
+extension KruzrModule::CommunicationManager : MessageUI::MFMessageComposeViewControllerDelegate {
+  @objc dynamic public func messageComposeViewController(_ controller: MessageUI::MFMessageComposeViewController, didFinishWith result: MessageUI::MessageComposeResult)
+}
+public enum MessageType {
+  case text
+  case whatsapp
+  public static func == (a: KruzrModule::MessageType, b: KruzrModule::MessageType) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@objc public protocol MessagesProtocolDelegate {
+  @objc func didSentMessage()
+  @objc func didNotSentMessage(error: Swift::String)
+}
+extension KruzrModule::TripEvent {
+  @nonobjc public class func fetchRequest() -> CoreData::NSFetchRequest<KruzrModule::TripEvent>
+  @objc @NSManaged nonisolated dynamic public var appEventId: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var eventTimestamp: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var gpsTimestamp: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var isSynchronized: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var latitude: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var longitude: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var speed: Swift::Float {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var tripState: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var trip: KruzrModule::Trip? {
+    @objc get
+    @objc set
+  }
+}
+public struct AchievementProgressResponse : Swift::Codable {
+  public let count: Swift::Int?
+  public let currentTier: Swift::String?
+  public let description: Swift::String?
+  public let name: Swift::String?
+  public let nextTier: Swift::String?
+  public let nextTierTripsRequired: Swift::Int?
+  public let remainingTrips: Swift::Int?
+  public let tiers: [KruzrModule::TierAnchorResponse]?
+  public let type: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct TierAnchorResponse : Swift::Codable {
+  public let name: Swift::String?
+  public let threshold: Swift::Int?
+  public init(fromDic: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc(TripEvent) nonisolated public class TripEvent : CoreData::NSManagedObject {
+  nonisolated public func getTripEvent() -> [Swift::String : Any]
+  @objc override nonisolated dynamic public init(entity: CoreData::NSEntityDescription, insertInto context: CoreData::NSManagedObjectContext?)
+  @objc deinit
+}
+public protocol VoiceInentDelegate : AnyObject {
+  func forCall(name: Swift::String, suggestedResults: [Contacts::CNContact])
+  func forNavigation(destination: Swift::String)
+  func forWhatsapp(name: Swift::String, suggestedResults: [Contacts::CNContact], message: Swift::String)
+  func forNormalText(name: Swift::String, suggestedResults: [Contacts::CNContact], message: Swift::String)
+  func didNotGetIntent()
+}
+@objc @_inheritsConvenienceInitializers public class IntentManager : ObjectiveC::NSObject {
+  public static var sharedInstance: KruzrModule::IntentManager
+  public func getIntent(text: Swift::String, afterCompletion: @escaping (_ intent: KruzrModule::Intent, _ text: Swift::String?, _ recipient: Swift::String) -> Swift::Void)
+  @objc override dynamic public init()
+  @objc deinit
+}
+public enum Intent : Swift::CaseIterable {
+  case call
+  case navigate
+  case whatsapp
+  case normalText
+  case none
+  public static func == (a: KruzrModule::Intent, b: KruzrModule::Intent) -> Swift::Bool
+  public typealias AllCases = [KruzrModule::Intent]
+  nonisolated public static var allCases: [KruzrModule::Intent] {
+    get
+  }
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers public class SpeechRecogniser : ObjectiveC::NSObject {
+  public static var sharedInstance: KruzrModule::SpeechRecogniser
+  weak public var speechPermissionDelegate: (any KruzrModule::SpeechPermissionProtocol)?
+  public var speechCallback: ((Swift::String) -> ())?
+  public func startRecording()
+  @objc override dynamic public init()
+  @objc deinit
+}
+public protocol SpeechPermissionProtocol : AnyObject {
+  func doNotHaveSpeechPermission()
+}
+public typealias ApiCompletionHandler = (Swift::Int, [Any], KruzrModule::Kruzr360Error?) -> Swift::Void
+public typealias NewApiCompletionHandler<T> = (T?, KruzrModule::Kruzr360Error?) -> Swift::Void
+public struct Kruzr360Error {
+  public let code: Swift::String
+  public let name: Swift::String
+  public let details: Swift::String
+}
+public struct JSON : Swift::Codable {
+  public init(from decoder: any Swift::Decoder) throws
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+@_hasMissingDesignatedInitializers public class DrivingSummary : Swift::Codable {
+  public var distance: Swift::Double?
+  public var trips: Swift::Int?
+  public var duration: Swift::Double?
+  public var safetyScore: Swift::Double?
+  public var hardAcceleration: Swift::Double?
+  public var speeding: Swift::Double?
+  public var braking: Swift::Double?
+  public var laneChange: Swift::Double?
+  public var hardTurn: Swift::Double?
+  public var fatigue: Swift::Double?
+  public var distraction: Swift::Double?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+public enum PeriodicalType {
+  case DAILY
+  case WEEKLY
+  case MONTHLY
+  case YEARLY
+  public static func == (a: KruzrModule::PeriodicalType, b: KruzrModule::PeriodicalType) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers public class KruzrHistoricData : Swift::Codable {
+  public var data: Swift::Double?
+  public var startDate: Swift::String
+  public var endDate: Swift::String
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class KruzrHistoricDoubleDataResponse : Swift::Codable {
+  public var data: Swift::Double?
+  public var historicData: [KruzrModule::KruzrHistoricData]
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class DrivingBehaviourScore : Swift::Codable {
+  public var hardAcceleration: Swift::Double?
+  public var historicHardAcceleration: [KruzrModule::KruzrHistoricData]
+  public var speeding: Swift::Double?
+  public var historicSpeeding: [KruzrModule::KruzrHistoricData]
+  public var braking: Swift::Double?
+  public var historicBraking: [KruzrModule::KruzrHistoricData]
+  public var laneChange: Swift::Double?
+  public var historicLaneChange: [KruzrModule::KruzrHistoricData]
+  public var hardTurn: Swift::Double?
+  public var historicHardTurn: [KruzrModule::KruzrHistoricData]
+  public var fatigue: Swift::Double?
+  public var historicFatigue: [KruzrModule::KruzrHistoricData]
+  public var distraction: Swift::Double?
+  public var historicDistraction: [KruzrModule::KruzrHistoricData]
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+public class UserDetails : Swift::Codable {
+  public var accountName: Swift::String?
+  public var averageTripScore: Swift::Double
+  public var companyName: Swift::String?
+  public var countryCode: Swift::String?
+  public var dob: Swift::String?
+  public var email: Swift::String?
+  public var gender: Swift::String?
+  public var phoneNumber: Swift::String?
+  public var totalDistanceTravelled: Swift::Double
+  public var totalTripCount: Swift::Int
+  public var totalTripDurationInSeconds: Swift::Double
+  public var userAccessRole: Swift::String?
+  public var userId: Swift::Int?
+  public var driverID: Swift::String?
+  public var username: Swift::String?
+  public var accountCompanyUserId: Swift::String?
+  public var currentStreak: Swift::Int64?
+  public var longestStreak: Swift::Int64?
+  public var referralCode: Swift::String?
+  public var profileTier: KruzrModule::UserProfileTier
+  public var getToken: Swift::String? {
+    get
+  }
+  public init()
+  public init(fromDictionary: [Swift::String : Any])
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class CurrentUserRank : Swift::Codable {
+  public var rank: Swift::Int?
+  public var percentile: Swift::Double?
+  public var averageTripScore: Swift::Double
+  public var totalCount: Swift::Int?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class LeaderboardUser : Swift::Codable {
+  public var rank: Swift::Int?
+  public var totalTripCount: Swift::Int?
+  public var averageTripScore: Swift::Double
+  public var anonymousName: Swift::String?
+  public var totalDistanceTravelled: Swift::Double
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class Address : Swift::Codable {
+  public var city: Swift::String?
+  public var country: Swift::String?
+  public var district: Swift::String?
+  public var postalCode: Swift::String?
+  public var state: Swift::String?
+  public var street: Swift::String?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class LocationModelResponse : Swift::Codable {
+  public var address: KruzrModule::Address?
+  public var latitude: Swift::Double?
+  public var longitude: Swift::Double?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class ClientTripExtras : Swift::Codable {
+  public var extras: KruzrModule::JSON?
+  public init()
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class TripExtraKeys : Swift::Codable {
+  public var clientTripExtras: KruzrModule::ClientTripExtras?
+  public var accountName: Swift::String?
+  public var companyName: Swift::String?
+  public var endCause: Swift::String?
+  public var build: Swift::String?
+  public var version: Swift::String?
+  public var policyNumber: Swift::String?
+  public var device: Swift::String?
+  public var tripType: Swift::Int?
+  public var fleetNumber: Swift::String?
+  public var fleetType: Swift::String?
+  public var fleetName: Swift::String?
+  public var wasCarNearbyDuringTrip: Swift::Bool?
+  public var savedVehicleIds: Swift::String?
+  public var connectedVehicleId: Swift::String?
+  public var parkingLocation: KruzrModule::LocationModelResponse?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class TripDetails : Swift::Codable {
+  public var tripId: Swift::Int?
+  public var userId: Swift::Int?
+  public var appTripId: Swift::String?
+  public var isCoPassenger: Swift::Bool
+  public var tripStartMode: Swift::String?
+  public var totalDistance: Swift::Double?
+  public var startTime: Swift::String?
+  public var startLocation: KruzrModule::LocationModelResponse?
+  public var endTime: Swift::String?
+  public var endLocation: KruzrModule::LocationModelResponse?
+  public var overallTripScore: Swift::Double?
+  public var tripScoringStatus: Swift::String?
+  public var extraKeys: KruzrModule::TripExtraKeys?
+  public var vehicleType: Swift::String?
+  public var duration: Swift::Double?
+  public var extraTripScores: KruzrModule::ExtraTripScores?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class ExtraTripScores : Swift::Codable {
+  public var hardAcceleration: Swift::Double?
+  public var hardBraking: Swift::Double?
+  public var hardTurn: Swift::Double?
+  public var speeding: Swift::Double?
+  public var drowsy: Swift::Double?
+  public var distraction: Swift::Double?
+  public var hardAccelerationStarRating: Swift::Double?
+  public var hardBrakingStarRating: Swift::Double?
+  public var hardTurnStarRating: Swift::Double?
+  public var speedingStarRating: Swift::Double?
+  public var drowsyStarRating: Swift::Double?
+  public var distractionStarRating: Swift::Double?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class SpeedStats : Swift::Codable {
+  public var avgSpeed: Swift::Double?
+  public var maxSpeed: Swift::Double?
+  public var minSpeed: Swift::Double?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class TripStats : Swift::Codable {
+  public var extraTripScores: KruzrModule::ExtraTripScores?
+  public var speedStats: KruzrModule::SpeedStats?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+public struct StreakResponseModel : Swift::Codable {
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension KruzrModule::SensorEvent {
+  @nonobjc public class func fetchRequest() -> CoreData::NSFetchRequest<KruzrModule::SensorEvent>
+  @objc @NSManaged nonisolated dynamic public var tripId: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var eventId: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var accelerationX: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var accelerationY: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var accelerationZ: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var gyroX: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var gyroY: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var gyroZ: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var magX: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var magY: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var magZ: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var gravityX: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var gravityY: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var gravityZ: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var quaternionX: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var quaternionY: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var quaternionZ: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var quaternionW: Swift::Double {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var timestamp: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var isSynced: Swift::Bool {
+    @objc get
+    @objc set
+  }
+}
+public enum Kruzr360ErrorGroup : Swift::String {
+  case general
+  case api
+  case initialisation
+  case network
+  case user
+  case trip
+  case fnol
+  case tripStart
+  case vehicle
+  case bluetooth
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum Kruzr360ErrorCode : Swift::String, Swift::CaseIterable {
+  case internalSDKError
+  case apiFailureReasonError
+  case apiFailureWithNoData
+  case missingLicenseKey
+  case invalidLicenseKey
+  case noInternetAccess
+  case errorRegisteringUser
+  case incompleteUserDetails
+  case licenseKeyExpired
+  case licenseQuotaExceeded
+  case requestTimeout
+  case serverError
+  case rateLimited
+  case authTokenExpired
+  case invalidRequestParameters
+  case responseParsingError
+  case sslHandshakeFailure
+  case noUserRegistered
+  case noUserFound
+  case errorFetchingDetails
+  case alreadyInTrip
+  case noOngoingTrip
+  case tripNotFound
+  case preciseLocationNotGranted
+  case previousTripProcessing
+  case tripStartConditionsNotMet
+  case gpsLocationUnavailable
+  case fnolAlreadyExists
+  case fnolNotFound
+  case fnolPhotoLimitReached
+  case invalidFnolPhoto
+  case fnolLocationUnavailable
+  case deviceNotSupported
+  case bluetoothNotOn
+  case permissionsNotGranted
+  case scanAlreadyHappening
+  case sdkNotInitialised
+  case noRegisteredUser
+  case accessFineLocationMissing
+  case accessBackgroundLocationMissing
+  case googleActivityRecognitionMissing
+  case showNotificationsMissing
+  case vehicleAlreadyExists
+  case noVehicleFoundWithPassedID
+  case invalidConfiguration
+  public var name: Swift::String {
+    get
+  }
+  public var details: Swift::String {
+    get
+  }
+  public func details(forMethod method: Swift::String) -> Swift::String
+  public var group: KruzrModule::Kruzr360ErrorGroup {
+    get
+  }
+  public var numericCode: Swift::Int {
+    get
+  }
+  public static func from(backendCode: Swift::String?) -> KruzrModule::Kruzr360ErrorCode
+  public static func from(httpStatusCode: Swift::Int?) -> KruzrModule::Kruzr360ErrorCode?
+  public static func from(networkError error: any Swift::Error) -> KruzrModule::Kruzr360ErrorCode
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [KruzrModule::Kruzr360ErrorCode]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [KruzrModule::Kruzr360ErrorCode] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+extension KruzrModule::Kruzr360ErrorCode : Foundation::LocalizedError {
+  public var errorDescription: Swift::String? {
+    get
+  }
+}
+extension KruzrModule::Kruzr360ErrorCode : Foundation::CustomNSError {
+  public static var errorDomain: Swift::String {
+    get
+  }
+  public var errorCode: Swift::Int {
+    get
+  }
+  public var errorUserInfo: [Swift::String : Any] {
+    get
+  }
+}
+public typealias onSuccess = () -> Swift::Void
+public typealias onError = () -> Swift::Void
+@available(*, deprecated, renamed: "Kruzr360")
+public typealias TripManager = KruzrModule::Kruzr360
+@available(*, deprecated, renamed: "Kruzr360Delegate")
+public typealias TripManagerDelegate = KruzrModule::Kruzr360Delegate
+@_inheritsConvenienceInitializers @objc(TripManager) public class Kruzr360 : ObjectiveC::NSObject {
+  public static let sharedInstance: KruzrModule::Kruzr360
+  public var currentTrip: KruzrModule::Trip?
+  weak public var delegate: (any KruzrModule::Kruzr360Delegate)?
+  public var tripStartedMode: KruzrModule::TripStartMode
+  weak public var fileUploaderDelegate: (any KruzrModule::FileUploderDelegate)?
+  public var isRealTimeEventSyncEnabled: Swift::Bool {
+    get
+  }
+  public func getAutoTripStartOnlyIfVehicleConnected() -> Swift::Bool
+  public func setAutoTripStartOnlyIfVehicleConnected(autoTripStartOnlyIfVehicleConnected isBluetoothConnected: Swift::Bool)
+  @objc override dynamic public init()
+  public func setupNetworkNotification()
+  @objc public func syncTripData(isFromTrip: Swift::Bool = false)
+  public func setup(withConfig: KruzrModule::Kruzr360Configuration, delegate: (any KruzrModule::Kruzr360Delegate)?, completion: @escaping (Swift::Bool, (any Swift::Error)?) -> Swift::Void)
+  public func getPendingFiles() -> Swift::Int
+  public func registerUser(user: KruzrModule::RegisterUserRequestModel, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::UserDetails>)
+  public func initiatingTripMonitoring()
+  public func isLoggedIn(delegate: any KruzrModule::IsRegisteredCallback)
+  public func logout()
+  public func getUserDetails(completion: @escaping (KruzrModule::UserDetails?, KruzrModule::Kruzr360Error?) -> Swift::Void)
+  public func provideFeedbackForTrip(tripID: Swift::String, feedback: Swift::String, completion: @escaping (_ status: Swift::Int, _ message: Swift::String) -> Swift::Void)
+  public func startTrip(clientTripExtra: [Swift::String : Any]?, afterCompletion: @escaping KruzrModule::NewApiCompletionHandler<Swift::Bool>)
+  public func stopTrip()
+  public func updateTrip(tripId: Swift::String, params: Swift::Dictionary<Swift::String, Any>, afterCompletion: @escaping (_ statusCode: Swift::Int) -> Swift::Void)
+  public func getTripList(limit: Swift::Int, offset: Swift::Int, completion: @escaping KruzrModule::NewApiCompletionHandler<[KruzrModule::TripDetails]>)
+  public func getTripDetailsById(id: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::TripDetails>)
+  public func wasCoPassengerInTrip(tripId: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::Bool>)
+  public func getLeaderboard(limit: Swift::Int, offset: Swift::Int, completion: @escaping KruzrModule::NewApiCompletionHandler<[KruzrModule::LeaderboardUser]>)
+  public func getCurrentUserLeaderboardRanking(completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::CurrentUserRank>)
+  public func getAggregatedDrivingScore(startDate: Foundation::Date, endDate: Foundation::Date, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::KruzrHistoricDoubleDataResponse>)
+  public func getAggregatedDrivingScore(startDate: Foundation::Date, endDate: Foundation::Date, periodicalType: KruzrModule::PeriodicalType, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::KruzrHistoricDoubleDataResponse>)
+  public func getAggregatedDistance(startDate: Foundation::Date, endDate: Foundation::Date, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::KruzrHistoricDoubleDataResponse>)
+  public func getAggregatedDistance(startDate: Foundation::Date, endDate: Foundation::Date, periodicalType: KruzrModule::PeriodicalType, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::KruzrHistoricDoubleDataResponse>)
+  public func getAggregatedDriveTime(startDate: Foundation::Date, endDate: Foundation::Date, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::KruzrHistoricDoubleDataResponse>)
+  public func getAggregatedDriveTime(startDate: Foundation::Date, endDate: Foundation::Date, periodicalType: KruzrModule::PeriodicalType, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::KruzrHistoricDoubleDataResponse>)
+  public func getDrivingBehaviourScore(startDate: Foundation::Date, endDate: Foundation::Date, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingBehaviourScore>)
+  public func getDrivingBehaviourScore(startDate: Foundation::Date, endDate: Foundation::Date, periodicalType: KruzrModule::PeriodicalType, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingBehaviourScore>)
+  public func getDrivingBehaviourScoreChange(periodicalType: KruzrModule::PeriodicalType, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingBehaviourScoreChange>)
+  public func getAggregatedDrivingBehaviourScoreChange(completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingBehaviourScoreChange>)
+  public func getDrivingSummary(startDate: Foundation::Date, endDate: Foundation::Date, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingSummary>)
+  public func getDrivingSummary(startDate: Foundation::Date, endDate: Foundation::Date, periodicalType: KruzrModule::PeriodicalType, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingSummary>)
+  public func removeAllVehicles(completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::Bool>)
+  public func getAllVehicles() -> [KruzrModule::Vehicle]
+  public func saveVehicle(vehicle: KruzrModule::Vehicle, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::Bool>)
+  public func updateVehicle(vehicle: KruzrModule::Vehicle, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::Bool>)
+  public func removeVehicle(vehicle: KruzrModule::Vehicle, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::Bool>)
+  public func scanForNearbyDevices(onScanningStarted: @escaping () -> Swift::Void, deviceFound: @escaping (_ device: KruzrModule::Vehicle) -> Swift::Void, onScanningFinished: @escaping () -> Swift::Void, requestUserToSwitchOnBluetooth: @escaping () -> Swift::Void, permissionsNotGranted: @escaping () -> Swift::Void, deviceNotSupported: @escaping () -> Swift::Void) throws
+  public func stopScanningForNearbyDevices()
+  public func setTripAutoStart(autoStart: Swift::Bool)
+  public func isTripAutoStartEnabled() -> Swift::Bool
+  public func setTripAutoEnd(autoEnd: Swift::Bool)
+  public func isTripAutoEndEnabled() -> Swift::Bool
+  public func setFileSyncOnlyOnWifi(wifiOnly: Swift::Bool)
+  public func isFileSyncOnlyOnWifiEnabled() -> Swift::Bool
+  public func getTripStatsById(id: Swift::String, after: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::TripStats>)
+  @objc deinit
+}
+extension KruzrModule::Kruzr360 : KruzrModule::DriveDetetionFrameworkDelegate {
+  public func didLocationUpdates(location: _LocationEssentials::CLLocation)
+  public func onStateChange(previousState: KruzrModule::MotionState, currentState: KruzrModule::MotionState)
+}
+extension KruzrModule::Kruzr360 {
+  public func flightLabel(forTripId tripId: Swift::String) -> Swift::String
+  public func getPendingFlightConfirmations() -> [Swift::String : Swift::Int]
+  public func resolveFlightPrompt(tripId: Swift::String, wasFlight: Swift::Bool)
+}
+extension KruzrModule::Kruzr360 {
+  public func getFnolIdForTrip(appTripId: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::String>)
+  public func createFnol(request: KruzrModule::FnolRequest, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::String>)
+  public func uploadFnolPhoto(fnolId: Swift::String, appTripId: Swift::String? = nil, imageType: KruzrModule::FnolImageType, photo: Foundation::URL, capturedAt: Foundation::Date, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::String>)
+  public func getEmergencyContacts(latitude: Swift::Double? = nil, longitude: Swift::Double? = nil, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::EmergencyResponse>)
+  public func getFnolList(cursor: Swift::String? = nil, limit: Swift::Int = 20, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::FnolList>)
+  public func getFnolDetails(fnolId: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::FnolDetails>)
+}
+extension KruzrModule::Kruzr360 {
+  public func isCrashDetectionEnabled() -> Swift::Bool
+  public func resolveCrashPrompt(tripId: Swift::String, wasCrash: Swift::Bool) throws
+  public func getCrashResponseTimeoutSeconds() -> Foundation::TimeInterval
+}
+@objc(TripManagerDelegate) public protocol Kruzr360Delegate {
+  @objc func detectedNewTrip()
+  @objc func didNotTripStart()
+  @objc func didTripStart()
+  @objc func didTripCreate(tripId: Swift::String)
+  @objc func didTripEnd()
+  @objc func didFileStartedUploading()
+  @objc func didFileUploded()
+  @objc func internetIssuesInUploading()
+  @objc optional func didFlagPossibleFlight(tripId: Swift::String, confidence: Swift::Int)
+  @objc optional func didDiscardTripAsFlight(tripId: Swift::String, confidence: Swift::Int)
+  @objc optional func didDetectCrash(tripId: Swift::String, detectedAt: Foundation::Date, location: _LocationEssentials::CLLocation?)
+  @objc optional func didResolveCrashPrompt(tripId: Swift::String, resolution: KruzrModule::CrashPromptResolution)
+}
+public protocol FileUploderDelegate : AnyObject {
+  func startedSyncing()
+  func pendingFilesCount(count: Swift::Int)
+  func didFinishUploading()
+}
+public protocol IsRegisteredCallback {
+  func onSuccess()
+  func onError(error: Swift::String)
+}
+extension KruzrModule::Kruzr360 {
+  public func getLeaderboardTop10(completion: @escaping KruzrModule::NewApiCompletionHandler<[KruzrModule::LeaderboardUser]>)
+  public func getUserStreak(completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::StreakResponseModel>)
+  public func getAchievements(delegate: any KruzrModule::MyAchievemtsProtocol)
+  public func getPendingFilesCount() -> Swift::Int
+  public func getPendingFilesSize() -> Swift::Int
+  public func setRealTimeEventSync(realTimeSync: Swift::Bool)
+  public func getTripEventsById(id: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<[KruzrModule::PossibleIntervention]>)
+  public func getTripRouteById(id: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::TripRoute>)
+  public func getTripInsights(id: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingInsights>)
+  public func getDataRangeInsights(startDate: Foundation::Date, endDate: Foundation::Date, completion: @escaping KruzrModule::NewApiCompletionHandler<KruzrModule::DrivingInsights>)
+  public func getAvailableRewards(delegate: any KruzrModule::FetchAvailableRewardsInterface)
+  public func getEarnedRewards(delegate: any KruzrModule::FetchEarnedRewardsInterface)
+  public func getUserTierRequirements(completion: @escaping KruzrModule::NewApiCompletionHandler<[KruzrModule::UserTierRequirement]>)
+}
+public enum Mode {
+  case detection
+  case autoTripEnabled
+  case autoTripDisabled
+  public static func == (a: KruzrModule::Mode, b: KruzrModule::Mode) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class StateManager : ObjectiveC::NSObject {
+  public static var sharedInstance: KruzrModule::StateManager
+  weak public var driveDetectionFrameworkDelegate: (any KruzrModule::DriveDetetionFrameworkDelegate)?
+  public var locationManager: CoreLocation::CLLocationManager? {
+    get
+  }
+  public func stopStateManager(mode: KruzrModule::Mode)
+  public func checkPermissions() -> Swift::Bool
+  public func missingPermission() -> KruzrModule::Kruzr360ErrorCode?
+  public func getIosMotionStateData() -> (Swift::String, Swift::Int)
+  @objc deinit
+}
+public enum MotionState {
+  case driving
+  case rest
+  public static func == (a: KruzrModule::MotionState, b: KruzrModule::MotionState) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+public enum PermissionStatus {
+  case notDetermined
+  case denied
+  case authorized
+  public static func == (a: KruzrModule::PermissionStatus, b: KruzrModule::PermissionStatus) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+public protocol DriveDetetionFrameworkDelegate : AnyObject {
+  func didLocationUpdates(location: _LocationEssentials::CLLocation)
+  func onStateChange(previousState: KruzrModule::MotionState, currentState: KruzrModule::MotionState)
+}
+public typealias KruzrBluetoothDeviceCoreDataClassSet = Foundation::NSSet
+@_inheritsConvenienceInitializers @objc(KruzrBluetoothDevice) nonisolated public class KruzrBluetoothDevice : CoreData::NSManagedObject {
+  @objc override nonisolated dynamic public init(entity: CoreData::NSEntityDescription, insertInto context: CoreData::NSManagedObjectContext?)
+  @objc deinit
+}
+public typealias KruzrBluetoothDeviceCoreDataPropertiesSet = Foundation::NSSet
+extension KruzrModule::KruzrBluetoothDevice {
+  @nonobjc public class func fetchRequest() -> CoreData::NSFetchRequest<KruzrModule::KruzrBluetoothDevice>
+  @objc @NSManaged nonisolated dynamic public var macID: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var name: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var isCarPlay: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var vehicleID: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged nonisolated dynamic public var vehicleNumber: Swift::String? {
+    @objc get
+    @objc set
+  }
+}
+extension KruzrModule::KruzrBluetoothDevice : Swift::Identifiable {
+  public typealias ID = Swift::ObjectIdentifier
+}
+public struct DrivingInsights : Swift::Codable {
+  public let appTripId: Swift::String?
+  public let safety: KruzrModule::SafetyInsights?
+  public let performance: KruzrModule::PerformanceInsights?
+  public let efficiency: KruzrModule::EfficiencyInsights?
+  public let contextual: KruzrModule::ContextualInsights?
+  public let comparative: KruzrModule::ComparativeInsights?
+  public let summary: [Swift::String]?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+@available(*, deprecated, renamed: "DrivingInsights")
+public typealias TripInsights = KruzrModule::DrivingInsights
+public struct SafetyInsights : Swift::Codable {
+  public let riskScore: Swift::Double?
+  public let interventionCount: Swift::Int?
+  public let criticalEvents: [Swift::String]?
+  public let safetyTips: [Swift::String]?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct PerformanceInsights : Swift::Codable {
+  public let drivingScore: Swift::Double?
+  public let smoothnessRating: Swift::Double?
+  public let speedCompliance: Swift::Double?
+  public let improvementAreas: [Swift::String]?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct EfficiencyInsights : Swift::Codable {
+  public let routeEfficiency: Swift::Double?
+  public let timeComparison: Swift::String?
+  public let fuelEfficiencyTips: [Swift::String]?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct ContextualInsights : Swift::Codable {
+  public let weatherImpact: Swift::String?
+  public let trafficConditions: Swift::String?
+  public let timeOfDay: Swift::String?
+  public let routeFamiliarity: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct ComparativeInsights : Swift::Codable {
+  public let personalTrends: [Swift::String]?
+  public let improvementAreas: [Swift::String]?
+  public let strongPoints: [Swift::String]?
+  public let overallProgress: Swift::String?
+  public let streakAnalysis: KruzrModule::StreakAnalysis?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct StreakAnalysis : Swift::Codable {
+  public let currentTripQualifies: Swift::Bool?
+  public let qualificationStatus: Swift::String?
+  public let streakTips: [Swift::String]?
+  public let potentialImpact: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct Vehicle : Swift::Codable {
+  public var name: Swift::String?
+  public var id: Swift::String
+  public var isCarDevice: Swift::Bool
+  public var vehicleId: Swift::String?
+  public var vehicleNumber: Swift::String?
+  public init(name: Swift::String?, id: Swift::String, isCarDevice: Swift::Bool, vehicleId: Swift::String?, vehicleNumber: Swift::String? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public enum KruzrFlightSignal : Swift::String, Swift::CaseIterable {
+  case cruise
+  case longCruise
+  case ascent
+  case cellularAbsence
+  case atAirport
+  case takeoffRoll
+  case prePressurisation
+  case displacement
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [KruzrModule::KruzrFlightSignal]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [KruzrModule::KruzrFlightSignal] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum KruzrFlightPhase : Swift::String {
+  case idle
+  case armed
+  case pending
+  case confirmed
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum KruzrTripFlightLabel : Swift::String {
+  case none
+  case atAirport
+  case flight
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum KruzrFlightTuning {
+}
+@_hasMissingDesignatedInitializers final public class KruzrFlightDetector {
+  public static let sharedInstance: KruzrModule::KruzrFlightDetector
+  final public var onFlightConfirmed: ((Swift::String, Swift::Int) -> Swift::Void)?
+  final public func start()
+  final public func beginFlightDetection(tripId: Swift::String, at fix: _LocationEssentials::CLLocation?, completion: ((_ flightPlausible: Swift::Bool) -> Swift::Void)? = nil)
+  final public func endFlightDetection(completion: @escaping (_ wasFlight: Swift::Bool, _ confidence: Swift::Int) -> Swift::Void)
+  final public func onTripDiscarded()
+  final public func onLocation(_ fix: _LocationEssentials::CLLocation)
+  final public func onAccelerationMagnitude(_ magnitude: Swift::Double, at time: Foundation::Date = Date())
+  final public var preTripSawAirport: Swift::Bool {
+    get
+  }
+  final public var shouldRefuseTripStart: Swift::Bool {
+    get
+  }
+  final public var isTripStartSuppressed: Swift::Bool {
+    get
+  }
+  final public func label(for tripId: Swift::String) -> KruzrModule::KruzrTripFlightLabel
+  final public func pendingFlightConfirmations() -> [Swift::String : Swift::Int]
+  final public func resolveFlightPrompt(tripId: Swift::String, wasFlight: Swift::Bool)
+  @objc deinit
+}
+public enum LOCATION_FREQUENCY {
+  case HIGH
+  case LOW
+  case MEDIUM
+  public static func == (a: KruzrModule::LOCATION_FREQUENCY, b: KruzrModule::LOCATION_FREQUENCY) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class VoiceAssistant : ObjectiveC::NSObject {
+  public static var sharedInstance: KruzrModule::VoiceAssistant
+  weak public var audioPermissionDelegate: (any KruzrModule::AudioPermissionProtocol)?
+  public func speak(text: Swift::String)
+  @objc deinit
+}
+public protocol AudioPermissionProtocol : AnyObject {
+  func doNotHaveAudioPermission()
+  func didFinishVoice()
+}
+extension KruzrModule::VoiceAssistant : AVFAudio::AVSpeechSynthesizerDelegate {
+  @objc dynamic public func speechSynthesizer(_ synthesizer: AVFAudio::AVSpeechSynthesizer, didFinish utterance: AVFAudio::AVSpeechUtterance)
+}
+@objc public class Interventions : ObjectiveC::NSObject {
+  public init(interventionsName: Swift::String, interventionsTime: Swift::String, interventionAddress: Swift::String)
+  public func getInterventionTuple() -> (Swift::String, Swift::String, Swift::String)
+  @objc deinit
+}
+public enum TripState {
+  case tripOff
+  case tripOn
+  case tripStart
+  case driving
+  case intermediate
+  case tripEnd
+  case finalStop
+  public func getTripState() -> Swift::String
+  public static func == (a: KruzrModule::TripState, b: KruzrModule::TripState) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+public protocol MyAchievemtsProtocol : AnyObject {
+  func onSuccess(_ myAchievements: KruzrModule::Achievements)
+  func onFailure(_ failureReason: Swift::String)
+}
+public protocol FetchAvailableRewardsInterface : AnyObject {
+  func onSuccess(_ availableRewards: [KruzrModule::AvailableReward])
+  func onFailure(_ failureReason: Swift::String)
+}
+public protocol FetchEarnedRewardsInterface : AnyObject {
+  func onSuccess(_ earnedRewards: [KruzrModule::EarnedReward])
+  func onFailure(_ failureReason: Swift::String)
+}
+public protocol RewardsInterface {
+  func fetchAvailableRewards(_ fetchAvailableRewardsInterface: any KruzrModule::FetchAvailableRewardsInterface)
+  func fetchEarnedRewards(_ fetchEarnedRewardsInterface: any KruzrModule::FetchEarnedRewardsInterface)
+}
+public struct Achievements : Swift::Codable {
+  public let hardAcceleration: KruzrModule::AchievementProgressResponse?
+  public let speeding: KruzrModule::AchievementProgressResponse?
+  public let hardTurn: KruzrModule::AchievementProgressResponse?
+  public let longTrips: KruzrModule::AchievementProgressResponse?
+  public let hardBraking: KruzrModule::AchievementProgressResponse?
+  public let overall: KruzrModule::AchievementProgressResponse?
+  public let after10pm: KruzrModule::AchievementProgressResponse?
+  public let drowsy: KruzrModule::AchievementProgressResponse?
+  public let referral: KruzrModule::AchievementProgressResponse?
+  public init(dictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct AvailableReward : Swift::Codable {
+  public var id: Swift::Int?
+  public var rewardCode: Swift::String?
+  public var title: Swift::String?
+  public var description: Swift::String?
+  public var points: Swift::Int?
+  public init(id: Swift::Int? = nil, rewardCode: Swift::String? = nil, title: Swift::String? = nil, description: Swift::String? = nil, points: Swift::Int? = nil)
+  public init(fromDic: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct EarnedReward : Swift::Codable {
+  public var id: Swift::Int?
+  public var rewardId: Swift::Int?
+  public var rewardCode: Swift::String?
+  public var title: Swift::String?
+  public var description: Swift::String?
+  public var points: Swift::Int?
+  public var earnedOn: Swift::String?
+  public init(id: Swift::Int? = nil, rewardId: Swift::Int? = nil, rewardCode: Swift::String? = nil, title: Swift::String? = nil, description: Swift::String? = nil, points: Swift::Int? = nil, earnedOn: Swift::String? = nil)
+  public init(fromDic: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct LeaderboardTop10UserResponse : Swift::Codable {
+  public let rank: Swift::Int
+  public let anonymousName: Swift::String
+  public let averageTripScore: Swift::Double
+  public let totalDistanceTravelled: Swift::Double
+  public let totalTripCount: Swift::Int
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public enum AchievementTier : Swift::String, Swift::Codable {
+  case none
+  case bronze
+  case silver
+  case gold
+  case platinum
+  case diamond
+  case legend
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum UserProfileTier : Swift::String, Swift::Codable {
+  case none
+  case rookie
+  case proDriver
+  case safetyChamp
+  case roadSensei
+  case legend
+  public var value: Swift::String {
+    get
+  }
+  public static func fromValue(_ value: Swift::String?) -> KruzrModule::UserProfileTier
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public struct UserTierRequirement : Swift::Codable {
+  public let grade: Swift::Int?
+  public let name: Swift::String?
+  public let description: Swift::String?
+  public let tier: KruzrModule::UserProfileTier?
+  public let requiredTrips: Swift::Int?
+  public let requiredScore: Swift::Double?
+  public init(fromDic: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public class Kruzr360Configuration {
+  public var licenseKey: Swift::String?
+  public var isILSDK: Swift::Bool?
+  public var shouldTripAutoStart: Swift::Bool
+  public var shouldTripAutoEnd: Swift::Bool
+  public var dataSyncPref: Swift::Bool
+  public var allowEventSyncRealTime: Swift::Bool
+  public var shouldTripAutoStartIfVehicleConnected: Swift::Bool
+  public var shouldDetectFlights: Swift::Bool
+  public var shouldDetectCrashes: Swift::Bool
+  public var crashResponseTimeoutSeconds: Swift::Double
+  public init(licenseKey: Swift::String?, isILSDK: Swift::Bool?)
+  public init(licenseKey: Swift::String?, isILSDK: Swift::Bool?, shouldTripAutoStart: Swift::Bool, shouldTripAutoEnd: Swift::Bool, dataSyncPref: Swift::Bool, allowEventSyncRealTime: Swift::Bool, shouldTripAutoStartIfVehicleConnected: Swift::Bool = false)
+  @objc deinit
+}
+public class ClientKruzr360ConfigurationMemory {
+  public var shouldTripAutoStart: Swift::Bool
+  public var shouldTripAutoEnd: Swift::Bool
+  public var dataSyncPref: Swift::Bool
+  public var allowEventSyncRealTime: Swift::Bool
+  public var shouldTripAutoStartIfVehicleConnected: Swift::Bool
+  public var shouldDetectFlights: Swift::Bool
+  public var shouldDetectCrashes: Swift::Bool
+  public var crashResponseTimeoutSeconds: Swift::Double
+  public init(shouldTripAutoStart: Swift::Bool = true, shouldTripAutoEnd: Swift::Bool = true, dataSyncPref: Swift::Bool = false, allowEventSyncRealTime: Swift::Bool = false, shouldTripAutoStartIfVehicleConnected: Swift::Bool = false)
+  @objc deinit
+}
+@available(*, deprecated, renamed: "Kruzr360Configuration")
+public typealias Kruzr360Configruration = KruzrModule::Kruzr360Configuration
+@available(*, deprecated, renamed: "ClientKruzr360ConfigurationMemory")
+public typealias ClientKruzr360ConfigrurationMemory = KruzrModule::ClientKruzr360ConfigurationMemory
+public class RegisterUserRequestModel {
+  public var profileTier: KruzrModule::UserProfileTier
+  public init(driverId: Swift::String, name: Swift::String, companyName: Swift::String, countryCode: Swift::String, email: Swift::String, phoneNumber: Swift::String? = nil, gender: Swift::String? = nil, dateOfBirth: Swift::String? = nil, referralCode: Swift::String? = nil, profileTier: KruzrModule::UserProfileTier = .none)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(SensorEvent) nonisolated public class SensorEvent : CoreData::NSManagedObject {
+  @objc override nonisolated dynamic public init(entity: CoreData::NSEntityDescription, insertInto context: CoreData::NSManagedObjectContext?)
+  @objc deinit
+}
+public struct PossibleInterventionAddress : Swift::Codable {
+  public let street: Swift::String?
+  public let city: Swift::String?
+  public let district: Swift::String?
+  public let state: Swift::String?
+  public let country: Swift::String?
+  public let postalCode: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct PossibleInterventionScoreStats : Swift::Codable {
+  public let average: Swift::Double?
+  public let min: Swift::Double?
+  public let max: Swift::Double?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct PossibleIntervention : Swift::Codable {
+  public let scoringType: Swift::String?
+  public let startTime: Swift::String?
+  public let startLatitude: Swift::Double?
+  public let startLongitude: Swift::Double?
+  public let startAddress: KruzrModule::PossibleInterventionAddress?
+  public let endTime: Swift::String?
+  public let endLatitude: Swift::Double?
+  public let endLongitude: Swift::Double?
+  public let endAddress: KruzrModule::PossibleInterventionAddress?
+  public let scoreStats: [Swift::String : KruzrModule::PossibleInterventionScoreStats]?
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct TripRoute : Swift::Codable {
+  public let type: Swift::String
+  public let crs: KruzrModule::CRS?
+  public let features: [KruzrModule::GeoJsonFeature]
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct CRS : Swift::Codable {
+  public let type: Swift::String
+  public let properties: KruzrModule::CRSProperties
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct CRSProperties : Swift::Codable {
+  public let name: Swift::String
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct GeoJsonFeature : Swift::Codable {
+  public let type: Swift::String
+  public let geometry: KruzrModule::Geometry
+  public let properties: KruzrModule::FeatureProperties
+  public let id: Swift::String
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public enum Geometry : Swift::Codable {
+  case point(KruzrModule::PointGeometry)
+  case lineString(KruzrModule::LineStringGeometry)
+  public init(from decoder: any Swift::Decoder) throws
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+public struct PointGeometry : Swift::Codable {
+  public let type: Swift::String
+  public let coordinates: [Swift::Double]
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct LineStringGeometry : Swift::Codable {
+  public let type: Swift::String
+  public let coordinates: [[Swift::Double]]
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FeatureProperties : Swift::Codable {
+  public let highlightType: Swift::String
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+@objc @_inheritsConvenienceInitializers public class CoreDataManager : ObjectiveC::NSObject {
+  public static var shared: KruzrModule::CoreDataManager
+  public func fetchAllTrips() -> [KruzrModule::Trip]
+  public func fetchAllTripEvents() -> [KruzrModule::TripEvent]
+  public func fetchTripEvents(tripId: Swift::String) -> [KruzrModule::TripEvent]
+  public func fetchUnsynchronizedTripEvents(trip: KruzrModule::Trip, page: Swift::Int, pageCount: Swift::Int) -> [KruzrModule::TripEvent]
+  public func fetchUnsynchronizedTripEventsCounts(trip: KruzrModule::Trip) -> Swift::Int
+  public func fetchTrip(tripId: Swift::String) -> KruzrModule::Trip
+  public func fetchRecentEvent() -> KruzrModule::TripEvent
+  public func fetchAllSensorEvent() -> [KruzrModule::SensorEvent]
+  public func fetchTripSensorEvents(tripId: Swift::String) -> [KruzrModule::SensorEvent]
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc public enum CrashPromptResolution : Swift::Int {
+  case noUserResponse
+  case userApproved
+  case userRejected
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+public struct FnolRequest : Swift::Codable {
+  public let appTripId: Swift::String?
+  public var crashDetails: KruzrModule::FnolCrashDetails
+  public let vehicleDetails: KruzrModule::FnolVehicleDetails
+  public let driverDetails: KruzrModule::FnolDriverDetails
+  public let otherDriverWilling: KruzrModule::OtherDriverWilling
+  public let witnessDetails: KruzrModule::FnolWitnessDetails?
+  public let otherDriverDetails: KruzrModule::FnolOtherDriverDetails?
+  public let otherVehicleDetails: KruzrModule::FnolOtherVehicleDetails?
+  public let hasWitness: Swift::Bool
+  public let confirmed: Swift::Bool
+  public init(appTripId: Swift::String? = nil, crashDetails: KruzrModule::FnolCrashDetails, vehicleDetails: KruzrModule::FnolVehicleDetails, driverDetails: KruzrModule::FnolDriverDetails, otherDriverWilling: KruzrModule::OtherDriverWilling, witnessDetails: KruzrModule::FnolWitnessDetails? = nil, otherDriverDetails: KruzrModule::FnolOtherDriverDetails? = nil, otherVehicleDetails: KruzrModule::FnolOtherVehicleDetails? = nil)
+  public init?(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolCrashDetails : Swift::Codable {
+  public let crashTime: Swift::String
+  public var crashLocation: KruzrModule::FnolCrashLocation?
+  public var crashArea: Swift::String?
+  public let accidentType: KruzrModule::AccidentType
+  public let crashType: KruzrModule::CrashType?
+  public init(crashTime: Foundation::Date, latitude: Swift::Double? = nil, longitude: Swift::Double? = nil, accidentType: KruzrModule::AccidentType, crashType: KruzrModule::CrashType? = nil)
+  public init?(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolCrashLocation : Swift::Codable {
+  public let latitude: Swift::Double
+  public let longitude: Swift::Double
+  public init(latitude: Swift::Double, longitude: Swift::Double)
+  public init?(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolVehicleDetails : Swift::Codable {
+  public let vehicleName: Swift::String
+  public let vehicleNumber: Swift::String
+  public let vehicleId: Swift::String
+  public init(vehicleName: Swift::String, vehicleNumber: Swift::String, vehicleId: Swift::String = "")
+  public init?(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolDriverDetails : Swift::Codable {
+  public let driverType: KruzrModule::DriverType
+  public let driverName: Swift::String
+  public let driverPhone: Swift::String
+  public init(driverType: KruzrModule::DriverType, driverName: Swift::String, driverPhone: Swift::String)
+  public init?(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolWitnessDetails : Swift::Codable {
+  public let witnessName: Swift::String
+  public let witnessPhone: Swift::String
+  public init(witnessName: Swift::String, witnessPhone: Swift::String)
+  public init?(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolOtherDriverAddress : Swift::Codable {
+  public let otherAddress1: Swift::String?
+  public let otherAddress2: Swift::String?
+  public init(otherAddress1: Swift::String? = nil, otherAddress2: Swift::String? = nil)
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolOtherVehicleDetails : Swift::Codable {
+  public let otherVehicleType: KruzrModule::OtherVehicleType?
+  public let otherVehicleModel: Swift::String?
+  public let otherVehicleNumber: Swift::String?
+  public init(otherVehicleType: KruzrModule::OtherVehicleType? = nil, otherVehicleModel: Swift::String? = nil, otherVehicleNumber: Swift::String? = nil)
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolOtherDriverDetails : Swift::Codable {
+  public let otherDriverName: Swift::String?
+  public let otherDriverPhone: Swift::String?
+  public let otherLicense: Swift::String?
+  public let address: KruzrModule::FnolOtherDriverAddress
+  public init(otherDriverName: Swift::String? = nil, otherDriverPhone: Swift::String? = nil, otherLicense: Swift::String? = nil, otherAddress1: Swift::String? = nil, otherAddress2: Swift::String? = nil)
+  public init(fromDictionary: [Swift::String : Any])
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FnolPhoto {
+  public let photoId: Swift::String?
+  public let url: Swift::String?
+  public let fileName: Swift::String?
+  public let timestamp: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+}
+public struct FnolDetails {
+  public let fnolId: Swift::String?
+  public let appTripId: Swift::String?
+  public let crashDetails: KruzrModule::FnolCrashDetails?
+  public let vehicleDetails: KruzrModule::FnolVehicleDetails?
+  public let driverDetails: KruzrModule::FnolDriverDetails?
+  public let hasWitness: Swift::Bool
+  public let witnessDetails: KruzrModule::FnolWitnessDetails?
+  public let otherDriverWilling: KruzrModule::OtherDriverWilling?
+  public let otherDriverDetails: KruzrModule::FnolOtherDriverDetails?
+  public let otherVehicleDetails: KruzrModule::FnolOtherVehicleDetails?
+  public let collisionPhotos: [KruzrModule::FnolPhoto]
+  public let damagePhotos: [KruzrModule::FnolPhoto]
+  public let platePhotos: [KruzrModule::FnolPhoto]
+  public let roadPhotos: [KruzrModule::FnolPhoto]
+  public let uploadedPhotoCount: Swift::Int
+  public let pendingPhotoCount: Swift::Int
+  public let createdAt: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+}
+public struct FnolListItem {
+  public let fnolId: Swift::String?
+  public let appTripId: Swift::String?
+  public let crashTime: Swift::String?
+  public let crashArea: Swift::String?
+  public let accidentType: KruzrModule::AccidentType?
+  public let vehicleDetails: KruzrModule::FnolVehicleDetails?
+  public let uploadedPhotoCount: Swift::Int
+  public let createdAt: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+}
+public struct FnolList {
+  public let items: [KruzrModule::FnolListItem]
+  public let nextCursor: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+}
+public struct EmergencyContact {
+  public let name: Swift::String?
+  public let number: Swift::String?
+  public init(fromDictionary: [Swift::String : Any])
+}
+public struct PartnerHospital {
+  public let name: Swift::String?
+  public let number: Swift::String?
+  public let distance: Swift::Double?
+  public let location: KruzrModule::FnolCrashLocation?
+  public init(fromDictionary: [Swift::String : Any])
+}
+public struct EmergencyResponse {
+  public let partnerHospitals: [KruzrModule::PartnerHospital]
+  public let ambulance: KruzrModule::EmergencyContact?
+  public let roadSideAssistance: KruzrModule::EmergencyContact?
+  public init(fromDictionary: [Swift::String : Any])
+}
+public enum AccidentType : Swift::String, Swift::Codable {
+  case vehicleCollision
+  case pedestrianOrAnimalCollision
+  case stationaryObjectCollision
+  case offRoad
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum CrashType : Swift::String, Swift::Codable {
+  case rearEnd
+  case sideImpact
+  case headOn
+  case multiVehicle
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum DriverType : Swift::String, Swift::Codable {
+  case `self`
+  case familyMember
+  case other
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum OtherDriverWilling : Swift::String, Swift::Codable {
+  case yes
+  case no
+  case yesButUnwilling
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum OtherVehicleType : Swift::String, Swift::Codable {
+  case twoWheeler
+  case fourWheeler
+  case busOrTruck
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum FnolImageType : Swift::String, Swift::Codable {
+  case collision
+  case damage
+  case plate
+  case road
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum TripStartMode {
+  case auto
+  case manual
+  case demo
+  public static func == (a: KruzrModule::TripStartMode, b: KruzrModule::TripStartMode) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers public class KruzrAnalytics : ObjectiveC::NSObject {
+  public static var SCREEN_SPLASH: Swift::String
+  public static var SCREEN_CAROUSEL_IMPRESSIVE: Swift::String
+  public static var SCREEN_CAROUSEL_FAMILY: Swift::String
+  public static var SCREEN_CAROUSEL_CONVENIENCE: Swift::String
+  public static var SCREEN_CAROUSEL_PERMISSION: Swift::String
+  public static var SCREEN_CAROUSEL_PERMISSION_OVERLAY: Swift::String
+  public static var SCREEN_LOGIN: Swift::String
+  public static var SCREEN_VERIFY_OTP: Swift::String
+  public static var SCREEN_SIGNUP: Swift::String
+  public static var SCREEN_HOME: Swift::String
+  public static var SCREEN_PREFERENCE: Swift::String
+  public static var SCREEN_PREFERENCE_FAVOURITE_LOCATIONS: Swift::String
+  public static var SCREEN_PREFERENCE_FAVOURITE_LOCATION_SEARCH: Swift::String
+  public static var SCREEN_PREFERENCE_FAVOURITE_CONTACTS: Swift::String
+  public static var SCREEN_NAV_DRAWER: Swift::String
+  public static var SCREEN_USER_PROFILE: Swift::String
+  public static var SCREEN_USER_TRIP_LIST: Swift::String
+  public static var SCREEN_USER_TRIP_SUMMARY: Swift::String
+  public static var SCREEN_USER_TRIP_SUMMARY_EXPANDED: Swift::String
+  public static var SCREEN_GROUP_LIST: Swift::String
+  public static var SCREEN_GROUP_USER_LIST: Swift::String
+  public static var SCREEN_GROUP_TRIP_LIST: Swift::String
+  public static var SCREEN_GROUP_MEMBER_TRIP_LIST: Swift::String
+  public static var SCREEN_GROUP_MEMBER_TRIP_SUMMARY: Swift::String
+  public static var SCREEN_GROUP_MEMBER_TRIP_SUMMARY_EXPANDED: Swift::String
+  public static var SCREEN_GROUP_CREATION_CONFIRMATION: Swift::String
+  public static var SCREEN_LEADER_BOARD: Swift::String
+  public static var SCREEN_FEEDBACK: Swift::String
+  public static var SCREEN_ABOUT_ALLIE: Swift::String
+  public static var SCREEN_CHOOSE_SINGLE_CONTACT: Swift::String
+  public static var SCREEN_CHOOSE_MULTIPLE_CONTACT: Swift::String
+  public static var SCREEN_TRIP_ONGOING_HOME: Swift::String
+  public static var SCREEN_TRIP_ONGOING_SEARCH_DESTINATION: Swift::String
+  public static var SCREEN_TRIP_ONGOING_DESTINATION_ROUTE_OVERVIEW: Swift::String
+  public static var SCREEN_TRIP_ONGOING_NAVIGATION: Swift::String
+  public static var SCREEN_TRIP_ONGOING_OVERLAY: Swift::String
+  public static var SCREEN_TRIP_ONGOING_OVERLAY_SOS_INITIAL: Swift::String
+  public static var SCREEN_TRIP_ONGOING_OVERLAY_CALL_INITIAL: Swift::String
+  public static var SCREEN_TRIP_ONGOING_OVERLAY_CALL_PROCESSING: Swift::String
+  public static var SCREEN_TRIP_ONGOING_OVERLAY_END_TRIP: Swift::String
+  public static var SCREEN_TRIP_ONGOING_OVERLAY_SHARE_TRIP: Swift::String
+  public static var eventprop_app_trip_id: Swift::String
+  public static var eventprop_group_id: Swift::String
+  public static var eventprop_group_member_id: Swift::String
+  public static var eventprop_internal_user_id: Swift::String
+  public static func setupSegment()
+  public static func setUserIdSegment(userId: Swift::String)
+  public static func recordScreenSegment(name: Swift::String, properties: [Swift::String : Any]?)
+  public static func logEvent(eventName: Swift::String, properties: [Swift::String : Any]?)
+  @objc override dynamic public init()
+  @objc deinit
+}
+extension KruzrModule::DataSync : Swift::Equatable {}
+extension KruzrModule::DataSync : Swift::Hashable {}
+extension KruzrModule::MessageType : Swift::Equatable {}
+extension KruzrModule::MessageType : Swift::Hashable {}
+extension KruzrModule::Intent : Swift::Equatable {}
+extension KruzrModule::Intent : Swift::Hashable {}
+extension KruzrModule::PeriodicalType : Swift::Equatable {}
+extension KruzrModule::PeriodicalType : Swift::Hashable {}
+extension KruzrModule::Kruzr360ErrorGroup : Swift::Equatable {}
+extension KruzrModule::Kruzr360ErrorGroup : Swift::Hashable {}
+extension KruzrModule::Kruzr360ErrorGroup : Swift::RawRepresentable {}
+extension KruzrModule::Kruzr360ErrorCode : Swift::Equatable {}
+extension KruzrModule::Kruzr360ErrorCode : Swift::Hashable {}
+extension KruzrModule::Kruzr360ErrorCode : Swift::RawRepresentable {}
+extension KruzrModule::Mode : Swift::Equatable {}
+extension KruzrModule::Mode : Swift::Hashable {}
+extension KruzrModule::MotionState : Swift::Equatable {}
+extension KruzrModule::MotionState : Swift::Hashable {}
+extension KruzrModule::PermissionStatus : Swift::Equatable {}
+extension KruzrModule::PermissionStatus : Swift::Hashable {}
+extension KruzrModule::KruzrFlightSignal : Swift::Equatable {}
+extension KruzrModule::KruzrFlightSignal : Swift::Hashable {}
+extension KruzrModule::KruzrFlightSignal : Swift::RawRepresentable {}
+extension KruzrModule::KruzrFlightPhase : Swift::Equatable {}
+extension KruzrModule::KruzrFlightPhase : Swift::Hashable {}
+extension KruzrModule::KruzrFlightPhase : Swift::RawRepresentable {}
+extension KruzrModule::KruzrTripFlightLabel : Swift::Equatable {}
+extension KruzrModule::KruzrTripFlightLabel : Swift::Hashable {}
+extension KruzrModule::KruzrTripFlightLabel : Swift::RawRepresentable {}
+extension KruzrModule::LOCATION_FREQUENCY : Swift::Equatable {}
+extension KruzrModule::LOCATION_FREQUENCY : Swift::Hashable {}
+extension KruzrModule::TripState : Swift::Equatable {}
+extension KruzrModule::TripState : Swift::Hashable {}
+extension KruzrModule::AchievementTier : Swift::Equatable {}
+extension KruzrModule::AchievementTier : Swift::Hashable {}
+extension KruzrModule::AchievementTier : Swift::RawRepresentable {}
+extension KruzrModule::UserProfileTier : Swift::Equatable {}
+extension KruzrModule::UserProfileTier : Swift::Hashable {}
+extension KruzrModule::UserProfileTier : Swift::RawRepresentable {}
+extension KruzrModule::CrashPromptResolution : Swift::Equatable {}
+extension KruzrModule::CrashPromptResolution : Swift::Hashable {}
+extension KruzrModule::CrashPromptResolution : Swift::RawRepresentable {}
+extension KruzrModule::AccidentType : Swift::Equatable {}
+extension KruzrModule::AccidentType : Swift::Hashable {}
+extension KruzrModule::AccidentType : Swift::RawRepresentable {}
+extension KruzrModule::CrashType : Swift::Equatable {}
+extension KruzrModule::CrashType : Swift::Hashable {}
+extension KruzrModule::CrashType : Swift::RawRepresentable {}
+extension KruzrModule::DriverType : Swift::Equatable {}
+extension KruzrModule::DriverType : Swift::Hashable {}
+extension KruzrModule::DriverType : Swift::RawRepresentable {}
+extension KruzrModule::OtherDriverWilling : Swift::Equatable {}
+extension KruzrModule::OtherDriverWilling : Swift::Hashable {}
+extension KruzrModule::OtherDriverWilling : Swift::RawRepresentable {}
+extension KruzrModule::OtherVehicleType : Swift::Equatable {}
+extension KruzrModule::OtherVehicleType : Swift::Hashable {}
+extension KruzrModule::OtherVehicleType : Swift::RawRepresentable {}
+extension KruzrModule::FnolImageType : Swift::Equatable {}
+extension KruzrModule::FnolImageType : Swift::Hashable {}
+extension KruzrModule::FnolImageType : Swift::RawRepresentable {}
+extension KruzrModule::TripStartMode : Swift::Equatable {}
+extension KruzrModule::TripStartMode : Swift::Hashable {}
