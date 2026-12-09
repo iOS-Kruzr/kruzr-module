@@ -1,4 +1,4 @@
-# Kruzr360 iOS SDK
+# Kruzr360 SDK
 
 ## iOS compatibility
 
