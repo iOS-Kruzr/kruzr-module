@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-compiler-version: Apple Swift version 6.4.4 effective-5.10 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
 // swift-module-flags: -target arm64-apple-ios18.6 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name KruzrModule
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
 import AVFAudio
 import AVFoundation
 import CallKit
@@ -801,10 +801,22 @@ extension KruzrModule::Kruzr360 : KruzrModule::DriveDetetionFrameworkDelegate {
   public func didLocationUpdates(location: _LocationEssentials::CLLocation)
   public func onStateChange(previousState: KruzrModule::MotionState, currentState: KruzrModule::MotionState)
 }
+@objc public enum TransitMode : Swift::Int {
+  case FLIGHT
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+public struct SuspectedTransit {
+  public let appTripId: Swift::String
+  public let transitMode: KruzrModule::TransitMode
+}
 extension KruzrModule::Kruzr360 {
-  public func flightLabel(forTripId tripId: Swift::String) -> Swift::String
-  public func getPendingFlightConfirmations() -> [Swift::String : Swift::Int]
-  public func resolveFlightPrompt(tripId: Swift::String, wasFlight: Swift::Bool)
+  public func getUnresolvedSuspectedTransits() -> [KruzrModule::SuspectedTransit]
+  @discardableResult
+  public func resolveSuspectedTransit(appTripId: Swift::String, confirmed: Swift::Bool) -> Swift::Bool
 }
 extension KruzrModule::Kruzr360 {
   public func getFnolIdForTrip(appTripId: Swift::String, completion: @escaping KruzrModule::NewApiCompletionHandler<Swift::String>)
@@ -828,8 +840,7 @@ extension KruzrModule::Kruzr360 {
   @objc func didFileStartedUploading()
   @objc func didFileUploded()
   @objc func internetIssuesInUploading()
-  @objc optional func didFlagPossibleFlight(tripId: Swift::String, confidence: Swift::Int)
-  @objc optional func didDiscardTripAsFlight(tripId: Swift::String, confidence: Swift::Int)
+  @objc optional func didDetectSuspectedTransit(mode: KruzrModule::TransitMode, appTripId: Swift::String)
   @objc optional func didDetectCrash(tripId: Swift::String, detectedAt: Foundation::Date, location: _LocationEssentials::CLLocation?)
   @objc optional func didResolveCrashPrompt(tripId: Swift::String, resolution: KruzrModule::CrashPromptResolution)
 }
@@ -1042,21 +1053,10 @@ public enum KruzrFlightPhase : Swift::String {
     get
   }
 }
-public enum KruzrTripFlightLabel : Swift::String {
-  case none
-  case atAirport
-  case flight
-  public init?(rawValue: Swift::String)
-  public typealias RawValue = Swift::String
-  public var rawValue: Swift::String {
-    get
-  }
-}
 public enum KruzrFlightTuning {
 }
 @_hasMissingDesignatedInitializers final public class KruzrFlightDetector {
   public static let sharedInstance: KruzrModule::KruzrFlightDetector
-  final public var onFlightConfirmed: ((Swift::String, Swift::Int) -> Swift::Void)?
   final public func start()
   final public func beginFlightDetection(tripId: Swift::String, at fix: _LocationEssentials::CLLocation?, completion: ((_ flightPlausible: Swift::Bool) -> Swift::Void)? = nil)
   final public func endFlightDetection(completion: @escaping (_ wasFlight: Swift::Bool, _ confidence: Swift::Int) -> Swift::Void)
@@ -1072,9 +1072,6 @@ public enum KruzrFlightTuning {
   final public var isTripStartSuppressed: Swift::Bool {
     get
   }
-  final public func label(for tripId: Swift::String) -> KruzrModule::KruzrTripFlightLabel
-  final public func pendingFlightConfirmations() -> [Swift::String : Swift::Int]
-  final public func resolveFlightPrompt(tripId: Swift::String, wasFlight: Swift::Bool)
   @objc deinit
 }
 public enum LOCATION_FREQUENCY {
@@ -1233,7 +1230,6 @@ public class Kruzr360Configuration {
   public var dataSyncPref: Swift::Bool
   public var allowEventSyncRealTime: Swift::Bool
   public var shouldTripAutoStartIfVehicleConnected: Swift::Bool
-  public var shouldDetectFlights: Swift::Bool
   public var shouldDetectCrashes: Swift::Bool
   public var crashResponseTimeoutSeconds: Swift::Double
   public init(licenseKey: Swift::String?, isILSDK: Swift::Bool?)
@@ -1246,7 +1242,6 @@ public class ClientKruzr360ConfigurationMemory {
   public var dataSyncPref: Swift::Bool
   public var allowEventSyncRealTime: Swift::Bool
   public var shouldTripAutoStartIfVehicleConnected: Swift::Bool
-  public var shouldDetectFlights: Swift::Bool
   public var shouldDetectCrashes: Swift::Bool
   public var crashResponseTimeoutSeconds: Swift::Double
   public init(shouldTripAutoStart: Swift::Bool = true, shouldTripAutoEnd: Swift::Bool = true, dataSyncPref: Swift::Bool = false, allowEventSyncRealTime: Swift::Bool = false, shouldTripAutoStartIfVehicleConnected: Swift::Bool = false)
@@ -1661,6 +1656,9 @@ extension KruzrModule::Kruzr360ErrorGroup : Swift::RawRepresentable {}
 extension KruzrModule::Kruzr360ErrorCode : Swift::Equatable {}
 extension KruzrModule::Kruzr360ErrorCode : Swift::Hashable {}
 extension KruzrModule::Kruzr360ErrorCode : Swift::RawRepresentable {}
+extension KruzrModule::TransitMode : Swift::Equatable {}
+extension KruzrModule::TransitMode : Swift::Hashable {}
+extension KruzrModule::TransitMode : Swift::RawRepresentable {}
 extension KruzrModule::Mode : Swift::Equatable {}
 extension KruzrModule::Mode : Swift::Hashable {}
 extension KruzrModule::MotionState : Swift::Equatable {}
@@ -1673,9 +1671,6 @@ extension KruzrModule::KruzrFlightSignal : Swift::RawRepresentable {}
 extension KruzrModule::KruzrFlightPhase : Swift::Equatable {}
 extension KruzrModule::KruzrFlightPhase : Swift::Hashable {}
 extension KruzrModule::KruzrFlightPhase : Swift::RawRepresentable {}
-extension KruzrModule::KruzrTripFlightLabel : Swift::Equatable {}
-extension KruzrModule::KruzrTripFlightLabel : Swift::Hashable {}
-extension KruzrModule::KruzrTripFlightLabel : Swift::RawRepresentable {}
 extension KruzrModule::LOCATION_FREQUENCY : Swift::Equatable {}
 extension KruzrModule::LOCATION_FREQUENCY : Swift::Hashable {}
 extension KruzrModule::TripState : Swift::Equatable {}
