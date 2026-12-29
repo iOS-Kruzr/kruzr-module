@@ -54253,6 +54253,13 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "KruzrModule"
+      },
+      {
         "kind": "TypeDecl",
         "name": "CrashPromptResolution",
         "printedName": "CrashPromptResolution",
@@ -68375,49 +68382,49 @@
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Network\/ApiDataManager.swift",
       "kind": "FloatLiteral",
-      "offset": 71959,
+      "offset": 74405,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Network\/ApiDataManager.swift",
       "kind": "FloatLiteral",
-      "offset": 72239,
+      "offset": 74685,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Network\/ApiDataManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 72280,
+      "offset": 74726,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Network\/ApiDataManager.swift",
       "kind": "FloatLiteral",
-      "offset": 72334,
+      "offset": 74780,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Network\/ApiDataManager.swift",
       "kind": "FloatLiteral",
-      "offset": 74569,
+      "offset": 77015,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Network\/ApiDataManager.swift",
       "kind": "FloatLiteral",
-      "offset": 75084,
+      "offset": 77530,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Network\/ApiDataManager.swift",
       "kind": "FloatLiteral",
-      "offset": 75173,
+      "offset": 77619,
       "length": 3,
       "value": "0.0"
     },
@@ -68977,7 +68984,7 @@
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Kruzr360.swift",
       "kind": "IntegerLiteral",
-      "offset": 135073,
+      "offset": 135205,
       "length": 2,
       "value": "20"
     },
@@ -70586,8 +70593,15 @@
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Logger.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11108,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Managers\/Logger.swift",
       "kind": "Dictionary",
-      "offset": 13403,
+      "offset": 13567,
       "length": 3,
       "value": "[]"
     },
@@ -70741,191 +70755,156 @@
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 284,
+      "offset": 330,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 363,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 403,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 380,
+      "offset": 505,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 461,
+      "offset": 592,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 533,
+      "offset": 670,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "FloatLiteral",
-      "offset": 608,
+      "offset": 751,
       "length": 5,
       "value": "39.23"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 666,
+      "offset": 815,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 752,
+      "offset": 907,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 825,
+      "offset": 986,
       "length": 4,
       "value": "3000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 916,
+      "offset": 1083,
       "length": 4,
       "value": "3000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 957,
+      "offset": 1130,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "FloatLiteral",
-      "offset": 1039,
+      "offset": 1218,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1112,
+      "offset": 1297,
       "length": 4,
       "value": "5000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "FloatLiteral",
-      "offset": 1156,
+      "offset": 1347,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1244,
+      "offset": 1441,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1327,
+      "offset": 1530,
       "length": 5,
       "value": "60000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1370,
+      "offset": 1579,
       "length": 5,
       "value": "10000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1413,
+      "offset": 1628,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1470,
+      "offset": 1691,
       "length": 4,
       "value": "3000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1560,
+      "offset": 1787,
       "length": 4,
       "value": "5000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1722,
+      "offset": 1955,
       "length": 2,
       "value": "30"
-    },
-    {
-      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1823,
-      "length": 2,
-      "value": "24"
-    },
-    {
-      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1828,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1833,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1871,
-      "length": 2,
-      "value": "20"
-    },
-    {
-      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1925,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1976,
-      "length": 1,
-      "value": "8"
-    },
-    {
-      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1980,
-      "length": 2,
-      "value": "60"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
@@ -70951,70 +70930,119 @@
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 2145,
+      "offset": 2116,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2176,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2311,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2316,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2321,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2400,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "Dictionary",
+      "offset": 2602,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 7131,
+      "length": 26,
+      "value": "\"co.kruzr.crash.config.v1\""
+    },
+    {
+      "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 2326,
+      "offset": 7943,
       "length": 12,
       "value": "1"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 2348,
+      "offset": 7965,
       "length": 12,
       "value": "2"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2467,
+      "offset": 8084,
       "length": 10,
       "value": "\"DETECTED\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2538,
+      "offset": 8155,
       "length": 11,
       "value": "\"CONFIRMED\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2594,
+      "offset": 8211,
       "length": 11,
       "value": "\"DISMISSED\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2652,
+      "offset": 8269,
       "length": 14,
       "value": "\"UNRESPONSIVE\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2753,
+      "offset": 8370,
       "length": 6,
       "value": "\"IDLE\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2786,
+      "offset": 8403,
       "length": 17,
       "value": "\"IMPACT_DETECTED\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2830,
+      "offset": 8447,
       "length": 17,
       "value": "\"CRASH_SUSPECTED\""
     },
@@ -71133,231 +71161,231 @@
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "StringLiteral",
-      "offset": 2149,
+      "offset": 2832,
       "length": 32,
       "value": "\"co.kruzr.crash.detection.queue\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2381,
+      "offset": 3064,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2395,
+      "offset": 3078,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2406,
+      "offset": 3089,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2419,
+      "offset": 3102,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2449,
+      "offset": 3132,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2469,
+      "offset": 3152,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2488,
+      "offset": 3171,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2509,
+      "offset": 3192,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2542,
+      "offset": 3225,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2561,
+      "offset": 3244,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2878,
+      "offset": 3561,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2897,
+      "offset": 3580,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2926,
+      "offset": 3609,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2954,
+      "offset": 3637,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 2971,
+      "offset": 3654,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3013,
+      "offset": 3696,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3023,
+      "offset": 3706,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3033,
+      "offset": 3716,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3043,
+      "offset": 3726,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3068,
+      "offset": 3751,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3080,
+      "offset": 3763,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3092,
+      "offset": 3775,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3105,
+      "offset": 3788,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 3641,
+      "offset": 4324,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 6167,
+      "offset": 6992,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "StringLiteral",
-      "offset": 6201,
+      "offset": 7026,
       "length": 39,
       "value": "\"Sensor rejected: GPS speed is invalid\""
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 7360,
+      "offset": 8227,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "FloatLiteral",
-      "offset": 7366,
+      "offset": 8233,
       "length": 5,
       "value": "0.001"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 7378,
+      "offset": 8245,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 7492,
+      "offset": 8364,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "FloatLiteral",
-      "offset": 7847,
+      "offset": 8724,
       "length": 5,
       "value": "19.61"
     },
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashDetectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 7875,
+      "offset": 8752,
       "length": 1,
       "value": "1"
     },
@@ -71385,7 +71413,7 @@
     {
       "filePath": "\/Volumes\/Extreme Pro\/Kruzr Tech Projects\/tech\/kruzr\/kruzr-trip-framework\/KruzrModule\/Crash\/CrashManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 2140,
+      "offset": 2850,
       "length": 4,
       "value": "true"
     },
